@@ -15,11 +15,14 @@ Add topics to the list that need to be documented for users or organizers. Once 
 
 ## Host Guide
 
+* Creating a Team
 * Inviting members to your team
+* Creating an Event
+* Adding a Place to an Event
 * Inviting attendees to your event
 * Tracking who attended and who didn't
 * Adding Presentations to your event
-* Creating an event series
+* Creating recurring events
 
 ## Organization Guide
 
