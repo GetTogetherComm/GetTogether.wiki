@@ -1,0 +1,1 @@
+How to delete or block a user from a group or event.
